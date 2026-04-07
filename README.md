@@ -1,10 +1,10 @@
 # megami-tensei-rpg
 
-A Megami Tensei-style first-person dungeon crawler RPG built in Go with a React frontend. Art assets are currently AI-generated placeholders — original sprites are in progress.
+A Megami Tensei-style first-person dungeon crawler RPG built in Go with a React frontend. Art assets are currently AI-generated placeholders.
 
 ## About
 
-Navigate grid-based dungeons in first person, recruit demons through LLM-powered negotiation, and fight turn-based battles with an elemental weakness system. Your party of three humans each controls a familiar demon — build your roster, exploit weaknesses, and manage resources across floors with no regeneration between fights.
+Navigate grid-based dungeons in first person, recruit demons through LLM-powered negotiation, and fight turn-based battles with an elemental weakness system. Your party of three humans each controls a familiar demon. You build your roster, exploit weaknesses, and manage resources across floors with no regeneration between fights.
 
 ## Stack
 
@@ -14,7 +14,7 @@ Navigate grid-based dungeons in first person, recruit demons through LLM-powered
 
 ## Status
 
-Early development. Core systems are being built out.
+Early dev
 
 ## Future Work
 
